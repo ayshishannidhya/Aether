@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aether "Slate & Amber" palette -->
+    <color name="surface_primary">#FF0F1923</color>
+    <color name="surface_secondary">#FF1A2735</color>
+    <color name="surface_tertiary">#FF243447</color>
+
+    <color name="accent_primary">#FFD4A853</color>
+    <color name="accent_secondary">#FFE8C474</color>
+
+    <color name="text_primary">#FFECF0F4</color>
+    <color name="text_secondary">#FF8899AA</color>
+    <color name="text_tertiary">#FF5C6F82</color>
+
+    <color name="sent_message_bg">#FF1E3A50</color>
+    <color name="received_message_bg">#FF1A2735</color>
+
+    <color name="error_color">#FFE05C5C</color>
+    <color name="success_color">#FF4CAF7D</color>
+
+    <color name="divider_color">#FF2A3D52</color>
+
+    <color name="status_online">#FF4CAF7D</color>
+    <color name="status_offline">#FF5C6F82</color>
+
+    <color name="transparent">#00000000</color>
+</resources>

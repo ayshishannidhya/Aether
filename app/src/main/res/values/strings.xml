@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aether</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_calls">Calls</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_settings">Settings</string>
+    <string name="type_a_message">Type a message\u2026</string>
+    <string name="send">Send</string>
+    <string name="back">Back</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="last_seen_recently">Last seen recently</string>
+    <string name="conversations_count">%d conversations</string>
+    <string name="messages_title">Messages</string>
+
+    <string name="aether_title">Aether</string>
+    <string name="backend_server_title">Backend server</string>
+    <string name="backend_server_hint">Use `10.0.2.2` for the Android emulator. On a real phone, use your computer LAN IP and keep the phone on the same network.</string>
+    <string name="backend_server_placeholder">http://10.0.2.2:8080/api</string>
+    <string name="save_server">Save server</string>
+    <string name="server_saved">Backend URL saved.</string>
+
+    <string name="register_screen_title">Create account</string>
+    <string name="register_screen_subtitle">Register first, then verify the phone OTP and email OTP on the next screen.</string>
+    <string name="otp_screen_title">Verify both OTPs</string>
+    <string name="otp_screen_subtitle">Use the separate OTP you received on your phone number and email address before login.</string>
+    <string name="login_screen_title">Login with email</string>
+    <string name="login_screen_subtitle">After OTP verification, sign in using email plus password.</string>
+
+    <string name="register_title">Registration details</string>
+    <string name="login_title">Email and password</string>
+    <string name="username_hint">Username</string>
+    <string name="first_name_hint">First name</string>
+    <string name="last_name_hint">Last name</string>
+    <string name="phone_hint">Mobile number</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="phone_otp_hint">Phone OTP</string>
+    <string name="email_otp_hint">Email OTP</string>
+    <string name="phone_otp_card_title">Phone number verification</string>
+    <string name="email_otp_card_title">Email verification</string>
+    <string name="verification_state_pending">Pending</string>
+    <string name="verification_state_verified">Verified</string>
+
+    <string name="register_button">Create account</string>
+    <string name="verify_phone_otp_button">Verify phone OTP</string>
+    <string name="verify_email_otp_button">Verify email OTP</string>
+    <string name="login_button">Login</string>
+    <string name="open_otp_page">Open OTP page</string>
+    <string name="open_login_page">Open login page</string>
+    <string name="open_register_page">Back to registration</string>
+
+    <string name="fill_required_fields">Fill all required fields first.</string>
+    <string name="registering_user">Creating account\u2026</string>
+    <string name="verifying_phone_otp">Verifying phone OTP\u2026</string>
+    <string name="verifying_email_otp">Verifying email OTP\u2026</string>
+    <string name="logging_in">Logging in\u2026</string>
+    <string name="register_success_message">Registration succeeded. Verify the phone OTP and email OTP next.</string>
+    <string name="phone_otp_verified_message">Phone OTP verified.</string>
+    <string name="email_otp_verified_message">Email OTP verified.</string>
+    <string name="otp_verification_complete_message">Both OTPs are verified. Continue with email and password.</string>
+    <string name="login_hint_after_partial_verification">Login uses email and password. Finish both OTPs if the backend still blocks sign-in.</string>
+    <string name="login_success_message">Login successful.</string>
+
+    <string name="logged_in_as">Logged in as %1$s (%2$s)</string>
+    <string name="not_logged_in">No active login found.</string>
+    <string name="live_sync_connected">Live sync connected. Tap here to reconnect if backend restarted.</string>
+    <string name="live_sync_disconnected">Live sync disconnected. Tap here to retry.</string>
+    <string name="empty_conversations_message">No registered users are cached on this device yet. Users appear here after register/login on this device or after live chat activity is seen from the backend.</string>
+</resources>
